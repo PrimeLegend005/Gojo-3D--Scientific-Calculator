@@ -1,0 +1,11 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #05060a; font-family: system-ui, sans-serif; }
+#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+#ai { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); width: min(680px, 94vw);
+      display: flex; gap: 8px; flex-wrap: wrap; z-index: 2; }
+#ai input { flex: 1; min-width: 0; padding: 12px 14px; font-size: 15px; color: #dff; outline: none;
+            background: rgba(8, 18, 28, .72); border: 1px solid #3dd; border-radius: 12px; backdrop-filter: blur(8px); }
+#ai input:focus-visible, #ai button:focus-visible { box-shadow: 0 0 0 2px #fff; }
+#ai button { padding: 0 16px; font-size: 16px; color: #9ef; cursor: pointer;
+             background: rgba(10, 30, 45, .8); border: 1px solid #3dd; border-radius: 12px; }
+#ai button.on { background: #e23; border-color: #e23; color: #fff; }
+#msg { flex-basis: 100%; min-height: 16px; text-align: center; font-size: 13px; color: #7cd; }

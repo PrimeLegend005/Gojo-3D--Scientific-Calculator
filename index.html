@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>3D Dynamic Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/mathjs@12.4.2/lib/browser/math.js"></script>
+  <script type="importmap">
+    {"imports":{
+      "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }}
+  </script>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="ai">
+    <input id="q" autocomplete="off" placeholder='Ask: "plot sine of x times cosine of y" or "derivative of x squared plus 3x"'>
+    <button id="mic" title="Voice input">🎤</button>
+    <button id="go">Run</button>
+    <div id="msg">Click the keys, type on your keyboard, or ask in plain English.</div>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
